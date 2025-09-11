@@ -1,3 +1,3 @@
-****Entrega 1 del Proyecto ****
+# **Entregables**
 
-**Entregables**
+[Canvas]
