@@ -1,8 +1,10 @@
 # Entregables 
 
-Canva:
+## Canva:
 
-Informe:
+## Informe:
 
-Video:
+## Video:
+
+## Trabajo en Equipo
 
