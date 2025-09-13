@@ -13,3 +13,7 @@ Link del video: https://youtu.be/o-Kk-PvHEE4
 
 ## Trabajo en Equipo
 
+[Acta Trabajo en Equipo.pdf](https://github.com/user-attachments/files/22316340/Acta.Trabajo.en.Equipo.pdf)
+
+
+
