@@ -9,5 +9,7 @@ El notebook se puede encontrar en la sección de code de este repositorio dentro
 
 ## Video:
 
+Link del video: https://youtu.be/o-Kk-PvHEE4
+
 ## Trabajo en Equipo
 
