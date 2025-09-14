@@ -7,7 +7,11 @@ El notebook también se puede encontrar en la sección de code de este repositor
 
 Notebook: [Proyecto1.ipynb](https://github.com/user-attachments/files/22316405/Proyecto1.ipynb)
 
+Documento con los datos de entrenamiento procesados: [procesamientoTextosODS.csv](https://github.com/user-attachments/files/22316429/procesamientoTextosODS.csv)
+
 Documento de excel con predicciones: [datos_prueba_con_labels.xlsx](https://github.com/user-attachments/files/22316406/datos_prueba_con_labels.xlsx)
+
+
 
 
 ## Informe:
