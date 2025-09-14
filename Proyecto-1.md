@@ -12,6 +12,9 @@ Documento de excel con predicciones: [datos_prueba_con_labels.xlsx](https://gith
 
 ## Informe:
 
+Informe: [Informe_proyecto_1.pdf](https://github.com/user-attachments/files/22316421/Informe_proyecto_1.pdf)
+
+
 ## Video:
 
 Link del video: https://youtu.be/o-Kk-PvHEE4
