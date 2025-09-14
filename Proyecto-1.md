@@ -1,7 +1,7 @@
 # Entregables 
 
-## Canva:
-Canva:[Canvas proyecto 1.pdf](https://github.com/user-attachments/files/22316433/Canvas.proyecto.1.pdf)
+## Canvas:
+Canvas:[Canvas proyecto 1.pdf](https://github.com/user-attachments/files/22316433/Canvas.proyecto.1.pdf)
 
 
 
