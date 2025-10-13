@@ -4,7 +4,7 @@
 [Proyecto1.ipynb](https://github.com/user-attachments/files/22892704/Proyecto1.ipynb)
 
 
-## **Video:**
+## **Archivos de Codigo para la aplicación**
 El código de la aplicación se encuentra dentro de la carpeta llamada Proyecto1-API. 
 También se encuentra en otra carpeta llamada Pipelines el pipeline utilizado y el archivo de transformación de los datos en el que se realiza el procesamiento de datos. 
 
@@ -14,7 +14,7 @@ Pipeline y archivo de transformacion (procesamiento de datos):
 [Pipeline.zip](https://github.com/user-attachments/files/22894059/Pipeline.zip)
 
 
-
+## **Video:**
 Link del video: https://youtu.be/i9A6B45TLy0
 
 ## **Documento con respuesta a preguntas:**
