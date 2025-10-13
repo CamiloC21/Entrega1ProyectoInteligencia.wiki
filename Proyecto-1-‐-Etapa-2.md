@@ -1,6 +1,8 @@
-**Notebook con reentrenamiento y aumentación:**
+#Entregables
 
-**Video:**
+## **Notebook con reentrenamiento y aumentación:**
 
-**Documento con respuesta a preguntas:**
+## **Video:**
+
+## **Documento con respuesta a preguntas:**
 
