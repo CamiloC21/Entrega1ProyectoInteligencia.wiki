@@ -1,6 +1,8 @@
 # Entregables
 
 ## **Notebook con reentrenamiento y aumentación:**
+[Proyecto1.ipynb](https://github.com/user-attachments/files/22892704/Proyecto1.ipynb)
+
 
 ## **Video:**
 El código de la aplicación se encuentra dentro de la carpeta llamada Proyecto1-API. 
