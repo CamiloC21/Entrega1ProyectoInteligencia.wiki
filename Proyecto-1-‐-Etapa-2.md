@@ -12,5 +12,7 @@ Link del video: https://youtu.be/i9A6B45TLy0
 
 ## **Documento con respuesta a preguntas:**
 
+[Teoría- etapa 2.docx](https://github.com/user-attachments/files/22893877/Teoria-.etapa.2.docx)
+
 
 
