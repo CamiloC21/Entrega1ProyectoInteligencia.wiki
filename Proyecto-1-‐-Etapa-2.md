@@ -11,9 +11,10 @@ También se encuentra en otra carpeta llamada Pipelines el pipeline utilizado y 
 Link del video: https://youtu.be/i9A6B45TLy0
 
 ## **Documento con respuesta a preguntas:**
-[Teoría- etapa 2.docx](https://github.com/user-attachments/files/22893877/Teoria-.etapa.2.docx)
+Documento: [Teoría- etapa 2.docx](https://github.com/user-attachments/files/22893877/Teoria-.etapa.2.docx)
 
 ## **Acta de trabajo en equipo:**
+Documento:  [acta etapa 2.docx](https://github.com/user-attachments/files/22894047/acta.etapa.2.docx)
 
 
 
